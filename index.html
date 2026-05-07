@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniil — Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.0.42/dist/lenis.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-glow"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- WebGL Canvas Background -->
+    <canvas id="webgl-bg"></canvas>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="#" class="logo">
+                <span class="logo-text">D</span>
+                <span class="logo-dot"></span>
+            </a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link" data-text="About">About</a>
+                <a href="#skills" class="nav-link" data-text="Skills">Skills</a>
+                <a href="#projects" class="nav-link" data-text="Projects">Projects</a>
+                <a href="#contact" class="nav-link" data-text="Contact">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <div class="badge-dot"></div>
+                <span>Available for work</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="line-wrapper"><span class="line">Full Stack</span></span>
+                <span class="line-wrapper"><span class="line">Developer</span></span>
+                <span class="line-wrapper accent"><span class="line">& Builder</span></span>
+            </h1>
+            <p class="hero-desc">
+                Crafting digital experiences with code, creativity, and attention to detail.
+                Specializing in Flutter, ESP32 embedded systems, and modern web applications.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary magnetic-btn">
+                    <span>View Projects</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20"><path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                </a>
+                <a href="#contact" class="btn btn-outline magnetic-btn">
+                    <span>Get in Touch</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+        <div class="hero-number">01</div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-tag">
+            <span class="tag-line"></span>
+            <span class="tag-text">About Me</span>
+        </div>
+        <div class="about-inner">
+            <div class="about-image-wrapper">
+                <div class="about-image">
+                    <div class="image-reveal"></div>
+                    <div class="image-placeholder">
+                        <div class="placeholder-grid">
+                            <div class="grid-cell"></div>
+                            <div class="grid-cell"></div>
+                            <div class="grid-cell"></div>
+                            <div class="grid-cell"></div>
+                            <div class="grid-cell active"></div>
+                            <div class="grid-cell"></div>
+                            <div class="grid-cell"></div>
+                            <div class="grid-cell active"></div>
+                            <div class="grid-cell"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-content">
+                <h2 class="section-title">
+                    <span class="title-word">Building</span>
+                    <span class="title-word">the</span>
+                    <span class="title-word accent">Future</span>
+                    <span class="title-word">with</span>
+                    <span class="title-word">Code</span>
+                </h2>
+                <p class="about-text">
+                    I'm a passionate developer who bridges the gap between hardware and software.
+                    From ESP32-S3 embedded controllers to Flutter mobile apps — I love building
+                    things that live in the real world and make an impact.
+                </p>
+                <p class="about-text">
+                    Currently focused on IoT systems, real-time communication protocols,
+                    and creating seamless user experiences across platforms.
+                </p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="5">0</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="24">0</span>
+                        <span class="stat-label">Projects Done</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="6">0</span>
+                        <span class="stat-label">ESP32 Devices</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-number">02</div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="section-tag dark">
+            <span class="tag-line"></span>
+            <span class="tag-text">Expertise</span>
+        </div>
+        <div class="skills-header">
+            <h2 class="section-title dark">
+                <span class="title-word">Skills</span>
+                <span class="title-word">&</span>
+                <span class="title-word accent">Tools</span>
+            </h2>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-card" data-skill="90">
+                <div class="skill-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                </div>
+                <h3>Flutter / Dart</h3>
+                <div class="skill-bar"><div class="skill-fill"></div></div>
+                <p>Mobile & desktop cross-platform apps with beautiful UI</p>
+            </div>
+            <div class="skill-card" data-skill="85">
+                <div class="skill-icon">
+                    <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM9 9h6v6H9z" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                </div>
+                <h3>ESP32 / Embedded</h3>
+                <div class="skill-bar"><div class="skill-fill"></div></div>
+                <p>IoT firmware, ESP-NOW, I2C, WebSocket, FreeRTOS</p>
+            </div>
+            <div class="skill-card" data-skill="80">
+                <div class="skill-icon">
+                    <svg viewBox="0 0 24 24"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                </div>
+                <h3>Full Stack Web</h3>
+                <div class="skill-bar"><div class="skill-fill"></div></div>
+                <p>React, Node.js, Python/Django, PostgreSQL</p>
+            </div>
+            <div class="skill-card" data-skill="75">
+                <div class="skill-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 18a8 8 0 110-16 8 8 0 010 16z" stroke="currentColor" stroke-width="2" fill="none"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                </div>
+                <h3>Real-time Systems</h3>
+                <div class="skill-bar"><div class="skill-fill"></div></div>
+                <p>WebSockets, MQTT, event-driven architecture</p>
+            </div>
+        </div>
+        <div class="marquee-wrapper">
+            <div class="marquee">
+                <div class="marquee-content">
+                    <span>Flutter</span><span class="sep">◆</span>
+                    <span>Dart</span><span class="sep">◆</span>
+                    <span>ESP32</span><span class="sep">◆</span>
+                    <span>C++</span><span class="sep">◆</span>
+                    <span>Python</span><span class="sep">◆</span>
+                    <span>JavaScript</span><span class="sep">◆</span>
+                    <span>Node.js</span><span class="sep">◆</span>
+                    <span>React</span><span class="sep">◆</span>
+                    <span>PostgreSQL</span><span class="sep">◆</span>
+                    <span>Git</span><span class="sep">◆</span>
+                    <span>PlatformIO</span><span class="sep">◆</span>
+                    <span>FreeRTOS</span><span class="sep">◆</span>
+                    <span>Flutter</span><span class="sep">◆</span>
+                    <span>Dart</span><span class="sep">◆</span>
+                    <span>ESP32</span><span class="sep">◆</span>
+                    <span>C++</span><span class="sep">◆</span>
+                </div>
+            </div>
+        </div>
+        <div class="section-number dark">03</div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="section-tag">
+            <span class="tag-line"></span>
+            <span class="tag-text">Selected Work</span>
+        </div>
+        <div class="projects-header">
+            <h2 class="section-title">
+                <span class="title-word">Featured</span>
+                <span class="title-word accent">Projects</span>
+            </h2>
+        </div>
+        <div class="projects-list">
+            <div class="project-item" data-color="#7c3aed">
+                <div class="project-number">01</div>
+                <div class="project-content">
+                    <div class="project-meta">
+                        <span class="project-year">2026</span>
+                        <span class="project-type">IoT / Flutter</span>
+                    </div>
+                    <h3 class="project-title">ESP32-S3 Master Controller</h3>
+                    <p class="project-desc">
+                        6-device LED matrix controller with ESP-NOW, WebSocket real-time sync,
+                        and multi-mode animations including wave propagation system.
+                    </p>
+                    <div class="project-tags">
+                        <span>Flutter</span><span>ESP32</span><span>C++</span><span>WebSocket</span>
+                    </div>
+                </div>
+                <div class="project-image">
+                    <div class="project-visual">
+                        <div class="hex-grid-mini">
+                            <div class="hex"></div><div class="hex"></div><div class="hex"></div>
+                            <div class="hex"></div><div class="hex active"></div><div class="hex"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="project-item" data-color="#059669">
+                <div class="project-number">02</div>
+                <div class="project-content">
+                    <div class="project-meta">
+                        <span class="project-year">2025</span>
+                        <span class="project-type">Web / Backend</span>
+                    </div>
+                    <h3 class="project-title">Lawyer Document Manager</h3>
+                    <p class="project-desc">
+                        Full-stack document management system with PDF processing,
+                        OCR, role-based access, and automated workflow pipelines.
+                    </p>
+                    <div class="project-tags">
+                        <span>Django</span><span>React</span><span>PostgreSQL</span><span>Docker</span>
+                    </div>
+                </div>
+                <div class="project-image">
+                    <div class="project-visual document-visual">
+                        <div class="doc-page"></div>
+                        <div class="doc-page"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="project-item" data-color="#dc2626">
+                <div class="project-number">03</div>
+                <div class="project-content">
+                    <div class="project-meta">
+                        <span class="project-year">2025</span>
+                        <span class="project-type">Open Source</span>
+                    </div>
+                    <h3 class="project-title">Kiwix Offline Search</h3>
+                    <p class="project-desc">
+                        Enhanced search engine for offline Wikipedia access.
+                        Custom ZIM indexing with fuzzy matching and full-text search.
+                    </p>
+                    <div class="project-tags">
+                        <span>Python</span><span>Rust</span><span>ZIM</span><span>Index</span>
+                    </div>
+                </div>
+                <div class="project-image">
+                    <div class="project-visual search-visual">
+                        <div class="search-ring"></div>
+                        <div class="search-ring"></div>
+                        <div class="search-ring"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-number">04</div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-bg"></div>
+        <div class="contact-inner">
+            <div class="contact-content">
+                <div class="section-tag dark">
+                    <span class="tag-line"></span>
+                    <span class="tag-text">Let's Talk</span>
+                </div>
+                <h2 class="contact-title">
+                    <span class="title-word">Ready to</span>
+                    <span class="title-word accent">build</span>
+                    <span class="title-word">something</span>
+                    <span class="title-word accent">amazing?</span>
+                </h2>
+                <p class="contact-text">
+                    Open for freelance projects, collaborations, and interesting opportunities.
+                    Let's discuss how I can help bring your ideas to life.
+                </p>
+                <div class="contact-links">
+                    <a href="mailto:contact@daniil.dev" class="contact-item magnetic-btn">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2" fill="none"/><path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                        </div>
+                        <span>contact@daniil.dev</span>
+                    </a>
+                    <a href="https://github.com/daniil" target="_blank" class="contact-item magnetic-btn">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                        </div>
+                        <span>github.com/daniil</span>
+                    </a>
+                    <a href="https://t.me/daniil" target="_blank" class="contact-item magnetic-btn">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                        </div>
+                        <span>@daniil</span>
+                    </a>
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent!');">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Your Name</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Your Email</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" required placeholder=" "></textarea>
+                        <label for="message">Your Message</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full magnetic-btn">
+                        <span>Send Message</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20"><path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+        <div class="section-number dark">05</div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-logo">
+                <span class="logo-text">D</span>
+                <span>2026</span>
+            </div>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
